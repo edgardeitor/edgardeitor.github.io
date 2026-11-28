@@ -7,3 +7,5 @@ venue: "Mathematical Biology Research Group, The University of British Columbia"
 date: 2023-05-01
 location: "Vancouver, Canada"
 ---
+
+This talk is based on [[12]](https://edgardeitor.github.io/publication/bulk-surface).

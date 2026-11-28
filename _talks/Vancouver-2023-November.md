@@ -7,3 +7,5 @@ venue: "Mathematical Biology Research Group, The University of British Columbia"
 date: 2023-11-20
 location: "Vancouver, Canada"
 ---
+
+This talk is based on [[9]](https://edgardeitor.github.io/publication/Crossditions).
