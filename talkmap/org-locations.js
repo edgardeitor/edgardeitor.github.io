@@ -71,8 +71,8 @@ var addressPoints = [
   ],
   [
     "Homoclinic snaking & localised patterns beyond all asymptotic orders<br />Leiden University; Leiden, the Netherlands",
-    52.1518157,
-    4.4811089
+    52.1594747,
+    4.4908843
   ],
   [
     "Maxwell points, the origin of nontrivial connections in multiscale systems<br />Technical University of Munich; Garching, Germany",
