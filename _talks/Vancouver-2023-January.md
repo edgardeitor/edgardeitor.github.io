@@ -8,4 +8,4 @@ date: 2023-01-16
 location: "Vancouver, Canada"
 ---
 
-This talk is based on [[9]](https://edgardeitor.github.io/publication/General-conditions).
+This talk is based on [[1]](https://edgardeitor.github.io/publication/General-conditions).

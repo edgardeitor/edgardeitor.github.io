@@ -3,7 +3,7 @@ title: "Engineering Teacher — Universidad Técnica Federico Santa María"
 collection: teaching
 type: "Undergraduate teaching"
 permalink: /teaching/UTFSM2
-venue: "Departmento de Matemática"
+venue: "Departamento de Matemática"
 date: 2018-01-01
 years: 2018–2020
 location: "Valparaíso, Chile"

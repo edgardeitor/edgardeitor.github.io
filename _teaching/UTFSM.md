@@ -3,7 +3,7 @@ title: "Teaching Assistant — Universidad Técnica Federico Santa María"
 collection: teaching
 type: "Undergraduate teaching"
 permalink: /teaching/UTFSM
-venue: "Departmento de Matemática"
+venue: "Departamento de Matemática"
 date: 2014-01-01
 years: 2014–2017
 location: "Valparaíso, Chile"
